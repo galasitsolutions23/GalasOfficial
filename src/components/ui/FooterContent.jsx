@@ -19,7 +19,7 @@ const FooterContent = ({
     // {name: "Digital Marketing", id: "/about/#about-sec"},
     // {name: "And more", id: "/about/#about-sec"},
     {name: "Software Development", id:"/about"},
-    {name: "Deep Techology", id:"/about"},
+    {name: "Deep Technology", id:"/about"},
     {name: "Artificial Intelligence", id:"/about"},
   ]
 
