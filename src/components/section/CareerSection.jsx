@@ -83,7 +83,7 @@ const CareerSection = () => {
 
   const jobListings = [
     {
-      date: "Feb, 2025",
+      date: "May, 2026",
       title: "Mern Stack Developer",
       skills: ["React Js", "ExpressJs", "Node Js", "MongoDB", "Restful Api"],
       includes: [
@@ -94,40 +94,29 @@ const CareerSection = () => {
       type: "Unpaid Internship",
       location: "Remote",
     },
+   
+ {
+  date: "May, 2026",
+  title: "React Native Developer",
+  skills: [
+    "JavaScript",
+    "React Native",
+    "Expo",
+    "Firebase",
+    "RESTful API",
+    "Nodejs",
+    "Redux",
+  ],
+  includes: [
+    "Hand on Experience with live projects",
+    "Internship Experience Certificate",
+  ],
+  duration: "6 Months",
+  type: "Unpaid Internship",
+  location: "Remote",
+},
     {
-      date: "Feb, 2025",
-      title: "Java Developer",
-      skills: ["React Js", "Java", "Springboot", "SQL", "RESTful API"],
-      includes: [
-        "Hand on Experience with live projects",
-        "Internship Experience Certificate",
-      ],
-      duration: "6 Months",
-      type: "Unpaid Internship",
-      location: "Remote",
-    },
-    {
-      date: "Feb, 2025",
-      title: "Flutter Developer",
-      skills: [
-        "Dart",
-        "Flutter",
-        "FireBase",
-        "Android Studio",
-        "RESTful API",
-        "Nodejs",
-        "Provider",
-      ],
-      includes: [
-        "Hand on Experience with live projects",
-        "Internship Experience Certificate",
-      ],
-      duration: "6 Months",
-      type: "Unpaid Internship",
-      location: "Remote",
-    },
-    {
-      date: "Feb, 2025",
+      date: "May, 2026",
       title: "UX/UI Designer",
       skills: [
         "Adobe XD",
@@ -146,41 +135,7 @@ const CareerSection = () => {
       type: "Unpaid Internship",
       location: "Remote",
     },
-    {
-      date: "Feb, 2025",
-      title: "Graphic Designer",
-      skills: [
-        "Adobe Illustrator",
-        "Adobe Photoshop",
-        "Canva",
-        "Sketch",
-        "Figma",
-      ],
-      includes: [
-        "Hand on Experience with live projects",
-        "Internship Experience Certificate",
-      ],
-      duration: "6 Months",
-      type: "Unpaid Internship",
-      location: "Remote",
-    },
-    {
-      date: "Feb, 2025",
-      title: "SEO Specialist",
-      skills: [
-        "On-Page SEO",
-        "Technical SEO",
-        "Cloudflare",
-        "Google Analytics",
-      ],
-      includes: [
-        "Hand on Experience with live projects",
-        "Internship Experience Certificate",
-      ],
-      duration: "6 Months",
-      type: "Unpaid Internship",
-      location: "Remote",
-    },
+   
   ];
 
   const handleApplyClick = () => {
